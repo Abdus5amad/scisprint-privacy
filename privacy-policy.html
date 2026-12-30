@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for SciSprint — Class 10 Science Learning App with 100% Offline Science Tutor." />
+  <title>Privacy Policy — SciSprint</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #eef4ff;
+      --border: #dbe4f0;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --badge-bg: #e0ecff;
+      --badge-text: #1e3a8a;
+      --accent-green-bg: #e6f6ec;
+      --accent-green-text: #166534;
+      --radius: 16px;
+      --shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 60%, #3b82f6 100%);
+      color: #ffffff;
+      padding: 40px 20px 56px;
+    }
+
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.01em;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #93c5fd;
+    }
+
+    .topbar h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .topbar p {
+      margin: 0;
+      max-width: 680px;
+      font-size: 1.02rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .meta-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: -28px auto 64px;
+      padding: 0 16px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .summary-item {
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .summary-item strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--badge-text);
+      margin-bottom: 3px;
+    }
+
+    .summary-item span {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      position: sticky;
+      top: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .toc h2 {
+      margin: 0 0 12px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+      font-size: 0.88rem;
+    }
+
+    .toc a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .content {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 30px;
+      box-shadow: var(--shadow);
+    }
+
+    section {
+      padding-bottom: 22px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 20px;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    section h2 {
+      margin: 0 0 10px;
+      font-size: 1.24rem;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .callout {
+      background: var(--accent-green-bg);
+      border-left: 4px solid #16a34a;
+      color: var(--accent-green-text);
+      padding: 12px 16px;
+      border-radius: 10px;
+      margin: 12px 0;
+      font-size: 0.94rem;
+    }
+
+    a {
+      color: var(--primary);
+      word-break: break-word;
+    }
+
+    a:hover {
+      color: var(--primary-hover);
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 10px 18px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .contact-btn:hover {
+      background: var(--primary-hover);
+      color: #ffffff;
+    }
+
+    footer {
+      max-width: 960px;
+      margin: 0 auto 48px;
+      padding: 0 16px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 820px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .toc {
+        position: static;
+      }
+
+      .content {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>SciSprint · BootScreen Labs</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p>
+        Clear, accurate privacy disclosures for <strong>SciSprint</strong> — the Class 10 Science
+        learning app featuring a <strong>100% Offline Science Tutor</strong>.
+      </p>
+      <div class="meta-row">
+        <span class="meta-pill">Last Updated: December 30, 2026</span>
+        <span class="meta-pill">Package: com.biosprint.app</span>
+        <span class="meta-pill">No Ads · No Trackers · Offline Tutor</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="summary-card" aria-label="Privacy Highlights">
+      <div class="summary-item">
+        <strong>100% Offline Science Tutor</strong>
+        <span>All Biology, Chemistry &amp; Physics answers run locally with zero external AI API calls.</span>
+      </div>
+      <div class="summary-item">
+        <strong>No Account Required</strong>
+        <span>No sign-up, login, email, or phone number is collected by SciSprint.</span>
+      </div>
+      <div class="summary-item">
+        <strong>Local Device Storage</strong>
+        <span>Progress, bookmarks, quiz scores &amp; Tutor history stay on your Android device.</span>
+      </div>
+      <div class="summary-item">
+        <strong>Optional Voice Input</strong>
+        <span>Microphone activates only when you tap the mic icon via Android SpeechRecognizer.</span>
+      </div>
+    </div>
+
+    <div class="layout">
+      <nav class="toc" aria-label="Table of Contents">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#developer">Developer Information</a></li>
+          <li><a href="#collection">Information Collection</a></li>
+          <li><a href="#local-storage">Local Device Storage</a></li>
+          <li><a href="#offline-tutor">Offline AI Tutor Processing</a></li>
+          <li><a href="#microphone">Microphone &amp; Voice Input</a></li>
+          <li><a href="#ads">Advertisements &amp; Rewarded Ads</a></li>
+          <li><a href="#billing">Google Play Billing &amp; Pro</a></li>
+          <li><a href="#analytics">Analytics &amp; Crash Reporting</a></li>
+          <li><a href="#third-party">Third-Party Services</a></li>
+          <li><a href="#security">Data Security</a></li>
+          <li><a href="#retention">Retention &amp; Deletion</a></li>
+          <li><a href="#children">Children's Privacy</a></li>
+          <li><a href="#rights">User Privacy Rights</a></li>
+          <li><a href="#updates">Policy Updates</a></li>
+          <li><a href="#contact">Contact Information</a></li>
+        </ol>
+      </nav>
+
+      <article class="content">
+        <section id="introduction">
+          <h2><span class="sec-num">1</span> Introduction</h2>
+          <p>
+            Welcome to <strong>SciSprint</strong>, an Android Class 10 Science learning application covering
+            Biology, Chemistry, and Physics for CBSE (NCERT) and Bihar Board (BSEB) students. This Privacy
+            Policy explains how SciSprint handles information based on the features actually implemented
+            in the current application build.
+          </p>
+        </section>
+
+        <section id="developer">
+          <h2><span class="sec-num">2</span> Developer Information</h2>
+          <ul>
+            <li><strong>Application Name:</strong> SciSprint</li>
+            <li><strong>Android Package ID:</strong> <code>com.biosprint.app</code></li>
+            <li><strong>Developer:</strong> Abdus Samad</li>
+            <li><strong>Studio:</strong> BootScreen Labs</li>
+            <li><strong>Contact:</strong> <a href="https://t.me/Abdus70047" target="_blank" rel="noopener noreferrer">Telegram (@Abdus70047)</a></li>
+          </ul>
+        </section>
+
+        <section id="collection">
+          <h2><span class="sec-num">3</span> Information Collection</h2>
+          <p>
+            SciSprint is built as an offline-first study companion. You do <strong>not</strong> need to
+            create an account or provide your email address, phone number, or personal identity to use the app.
+          </p>
+          <p>
+            The developer does <strong>not</strong> collect, sell, rent, or transmit your personal information,
+            quiz scores, bookmarks, study progress, or Science Tutor questions to developer-controlled servers.
+          </p>
+        </section>
+
+        <section id="local-storage">
+          <h2><span class="sec-num">4</span> Local Device Storage</h2>
+          <p>
+            All data generated during study is stored <strong>locally on your Android device</strong> using
+            SQLite and <code>SharedPreferences</code>:
+          </p>
+          <ul>
+            <li>Display name preference (defaults to <code>Student</code> and is never uploaded)</li>
+            <li>Language (English / Hindi), board (CBSE / BSEB), theme, and reading text size settings</li>
+            <li>Daily study goals, reminder time preferences, and completed topic progress</li>
+            <li>Flashcard mastery, chapter/topic bookmarks, mistake notebook, mock tests, and OMR practice attempts</li>
+            <li>Offline Science Tutor chat history, recent questions, and bookmarked answers (stored separately in <code>scisprint_offline_tutor</code>)</li>
+          </ul>
+        </section>
+
+        <section id="offline-tutor">
+          <h2><span class="sec-num">5</span> Offline AI / Science Tutor Processing</h2>
+          <div class="callout">
+            <strong>100% Offline Science Tutor:</strong> No internet connection is required to ask questions
+            or receive answers in the Science Tutor.
+          </div>
+          <ul>
+            <li><strong>Gemini API</strong> has been completely removed from the Android Tutor.</li>
+            <li><strong>Cloudflare Worker</strong> (<code>/api/tutor</code>) requests have been removed from the Android Tutor.</li>
+            <li><strong>No external AI API</strong> is used by the Tutor.</li>
+            <li>All Biology, Chemistry, and Physics knowledge (155 verified structured entries across 14 chapters) is bundled directly inside the app.</li>
+            <li>Student questions are matched, normalized, and formatted locally on the device.</li>
+            <li>Tutor chat history, recent questions, and bookmarked answers remain strictly local on your device.</li>
+          </ul>
+        </section>
+
+        <section id="microphone">
+          <h2><span class="sec-num">6</span> Microphone and Voice Input</h2>
+          <p>
+            SciSprint requests the <code>RECORD_AUDIO</code> permission solely for optional voice input inside
+            the Science Tutor:
+          </p>
+          <ul>
+            <li>The microphone is active <strong>only</strong> when you explicitly tap the microphone button.</li>
+            <li>SciSprint does not record in the background and does not store raw audio recordings.</li>
+            <li>Voice recognition relies on Android's system <code>SpeechRecognizer</code> service. Depending on your device settings, your system speech provider (such as Google Speech Services) may process audio locally or over the internet to convert speech to text.</li>
+            <li>Denying microphone permission does not affect typing or any other feature of the app.</li>
+          </ul>
+        </section>
+
+        <section id="ads">
+          <h2><span class="sec-num">7</span> Advertisements and Rewarded Ads</h2>
+          <p>
+            The current build of SciSprint does <strong>not</strong> contain any advertising SDKs, banner ads,
+            interstitial ads, or rewarded video ads. If advertising is introduced in a future version, this
+            Privacy Policy will be updated before those features are enabled.
+          </p>
+        </section>
+
+        <section id="billing">
+          <h2><span class="sec-num">8</span> Google Play Billing and Pro Purchases</h2>
+          <p>
+            The current build of SciSprint does <strong>not</strong> integrate Google Play Billing, in-app
+            purchases, or paid Pro subscriptions. If optional paid features are added in the future, payments
+            will be processed securely through Google Play Billing and disclosed in an updated version of this policy.
+          </p>
+        </section>
+
+        <section id="analytics">
+          <h2><span class="sec-num">9</span> Analytics and Crash Reporting</h2>
+          <p>
+            The current build of SciSprint does <strong>not</strong> include third-party analytics or
+            crash-reporting SDKs (such as Firebase Analytics, Crashlytics, Sentry, Mixpanel, or Amplitude).
+          </p>
+        </section>
+
+        <section id="third-party">
+          <h2><span class="sec-num">10</span> Third-Party Services and External Links</h2>
+          <p>
+            While the Science Tutor and bundled study library run completely offline, the app manifest retains
+            the standard <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions. Certain
+            user-initiated interactions involve external services governed by their own privacy policies:
+          </p>
+          <ul>
+            <li><strong>Android System Speech Recognition:</strong> Used only when you tap the microphone button.</li>
+            <li><strong>External Links (opened only when tapped):</strong> This Privacy Policy page, developer Telegram (<a href="https://t.me/Abdus70047" target="_blank" rel="noopener noreferrer">t.me/Abdus70047</a>), BootScreen Labs channel (<a href="https://t.me/BootScreenLabs" target="_blank" rel="noopener noreferrer">t.me/BootScreenLabs</a>), and optional support page (<a href="https://buymeacoffee.com/RahilAnwar" target="_blank" rel="noopener noreferrer">buymeacoffee.com/RahilAnwar</a>).</li>
+            <li><strong>Android Share Sheet:</strong> Shared notes, answers, or progress summaries are sent only to the app you choose.</li>
+          </ul>
+        </section>
+
+        <section id="security">
+          <h2><span class="sec-num">11</span> Data Security</h2>
+          <p>
+            By storing study progress and Tutor history locally on your device and eliminating remote AI calls
+            from the Tutor, SciSprint minimizes exposure of your learning data over networks. Local files are
+            protected by Android's application sandbox. Please note that <code>android:allowBackup="true"</code>
+            is enabled in the manifest, so your Android device's backup settings may include app data if enabled.
+          </p>
+        </section>
+
+        <section id="retention">
+          <h2><span class="sec-num">12</span> Data Retention and Deletion</h2>
+          <p>
+            Your local data stays on your device until you clear it or uninstall SciSprint:
+          </p>
+          <ul>
+            <li><strong>Tutor Chat History:</strong> Tap the delete/clear icon inside the Science Tutor screen.</li>
+            <li><strong>Study Progress:</strong> Open <strong>Settings → Progress &amp; Data → Reset learning progress</strong>.</li>
+            <li><strong>Temporary Cache:</strong> Open <strong>Settings → Offline &amp; Storage → Clear temporary cache</strong>.</li>
+            <li><strong>All App Data:</strong> Clear app storage from Android System Settings or uninstall SciSprint.</li>
+          </ul>
+        </section>
+
+        <section id="children">
+          <h2><span class="sec-num">13</span> Children's Privacy</h2>
+          <p>
+            SciSprint is an educational study tool built for Class 10 students. Because it requires no account,
+            contains no ads or trackers, and processes all Science Tutor queries locally on the device, it
+            avoids unnecessary collection of children's personal information. Parents or guardians with questions
+            may contact the developer directly via Telegram below.
+          </p>
+        </section>
+
+        <section id="rights">
+          <h2><span class="sec-num">14</span> User Privacy Rights</h2>
+          <p>
+            Because your data is stored locally on your device rather than on developer servers, you remain in
+            full control of your information. You can view your progress, export your study summary as text,
+            reset progress, clear Tutor history, revoke microphone permission in Android Settings, or uninstall
+            the application at any time.
+          </p>
+        </section>
+
+        <section id="updates">
+          <h2><span class="sec-num">15</span> Policy Updates</h2>
+          <p>
+            This Privacy Policy may be updated when new features, permissions, or services are added to
+            SciSprint. Any changes will be reflected by updating the <strong>Last Updated</strong> date at the
+            top of this page and publishing the revised policy at this same URL.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2><span class="sec-num">16</span> Contact Information</h2>
+          <p>
+            If you have any questions, suggestions, or privacy concerns regarding SciSprint, please reach out
+            to the developer directly:
+          </p>
+          <p>
+            <strong>Abdus Samad — BootScreen Labs</strong><br />
+            <a class="contact-btn" href="https://t.me/Abdus70047" target="_blank" rel="noopener noreferrer">
+              Contact on Telegram (@Abdus70047)
+            </a>
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SciSprint · Developed by Abdus Samad (BootScreen Labs) · No ads or tracking scripts on this page.</p>
+  </footer>
+</body>
+</html>
